@@ -1,0 +1,15 @@
+sequenceDiagram
+    participant U as User Client
+    participant G as Gateway Service
+    participant M as Message Service
+    participant DB as Message DB
+    participant B as Message Broker
+    participant N as Notification Service
+
+    U->>G: Send message
+    G->>M: Validate and forward
+    M->>DB: Save message
+    M->>B: Publish MessageCreated
+    B->>N: Deliver event
+    G-->>U: Confirm delivery
+    N-->>U: Push notification if needed

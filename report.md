@@ -10,3 +10,9 @@
 Файл: `diagrams/class_diagram.mmd`
 
 Диаграмата показва основните обекти: User, Guild, Channel, Message и Role.
+
+# UML Sequence диаграма
+
+Файл: `diagrams/sequence_message.mmd`
+
+Показва процеса при изпращане на съобщение.
