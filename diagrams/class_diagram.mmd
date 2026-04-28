@@ -1,0 +1,40 @@
+classDiagram
+    class User {
+        +id
+        +username
+        +email
+        +status
+    }
+
+    class Guild {
+        +id
+        +name
+        +ownerId
+    }
+
+    class Channel {
+        +id
+        +guildId
+        +name
+        +type
+    }
+
+    class Message {
+        +id
+        +channelId
+        +authorId
+        +content
+        +createdAt
+    }
+
+    class Role {
+        +id
+        +name
+        +permissions
+    }
+
+    User "1" --> "*" Message
+    Guild "1" --> "*" Channel
+    Guild "1" --> "*" Role
+    Channel "1" --> "*" Message
+    User "*" --> "*" Guild
