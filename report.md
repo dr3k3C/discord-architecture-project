@@ -16,3 +16,9 @@
 Файл: `diagrams/sequence_message.mmd`
 
 Показва процеса при изпращане на съобщение.
+
+# UML Deployment диаграма
+
+Файл: `diagrams/deployment_diagram.mmd`
+
+Показва разполагането на услугите, базите данни и комуникацията между тях.

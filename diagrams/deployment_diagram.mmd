@@ -1,0 +1,14 @@
+flowchart TB
+    Client[Web / Mobile Client] --> LB[Load Balancer]
+    LB --> Gateway[Gateway Service]
+    Gateway --> Auth[Auth Service]
+    Gateway --> Message[Message Service]
+    Gateway --> Voice[Voice Service]
+    Message --> MessageDB[(Message DB)]
+    Auth --> UserDB[(User DB)]
+    Message --> Broker[Kafka / RabbitMQ]
+    Broker --> Notification[Notification Service]
+    Notification --> Push[Push Provider]
+    Voice --> VoiceNodes[Regional Voice Nodes]
+    Search[Search Service] --> SearchDB[(Search Index)]
+    Message --> Search
